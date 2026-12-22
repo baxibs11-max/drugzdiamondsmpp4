@@ -1,0 +1,13 @@
+name: drugzdiamondsmp
+version: 1.0.0
+main: hu.drugz.diamondsmp.DrugzDiamondSMP
+api-version: '1.21'
+description: Egyedi receptek, azonnali fozes, vegtelen trade, /string, egyetlen buzogany, nincs netherite szett
+commands:
+  string:
+    description: Feltolti az inventory ures helyeit fonallal
+    usage: /string
+permissions:
+  drugz.string.nocd:
+    description: A /string parancs varakozas nelkul (a DrugzQuests 10. kuldetesenek jutalma)
+    default: false
